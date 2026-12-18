@@ -52,6 +52,41 @@
       }
     ]
   },
+  "demographics": {
+    "demographicsVersion": 1,
+    "files": [
+      {
+        "downloadUrl": "https://raw.githubusercontent.com/TheEduardoConde/DistrictTiles/main/demographics/age.json",
+        "path": "demographics/age.json",
+        "sha256": "f5de22bdc0c510bc2c894ee6b2bbf6dd442f2526fa9d9f9f5593edec0bec9484",
+        "sizeBytes": 173124
+      },
+      {
+        "downloadUrl": "https://raw.githubusercontent.com/TheEduardoConde/DistrictTiles/main/demographics/homes_income_education.json",
+        "path": "demographics/homes_income_education.json",
+        "sha256": "55331b0236c9ab0c9221706f1d415fc20971491be593f268a8977b5e0f8d0848",
+        "sizeBytes": 210936
+      },
+      {
+        "downloadUrl": "https://raw.githubusercontent.com/TheEduardoConde/DistrictTiles/main/demographics/language.json",
+        "path": "demographics/language.json",
+        "sha256": "ebaea5cdb08da255070b6afc61f79baa41b457aa52a531a04a5a8ff108386c10",
+        "sizeBytes": 298341
+      },
+      {
+        "downloadUrl": "https://raw.githubusercontent.com/TheEduardoConde/DistrictTiles/main/demographics/people.json",
+        "path": "demographics/people.json",
+        "sha256": "20eb1f8077a9b46fff6bfc13c809b18f11d5085bc1cad4de9c5327a139f1b71e",
+        "sizeBytes": 91277
+      },
+      {
+        "downloadUrl": "https://raw.githubusercontent.com/TheEduardoConde/DistrictTiles/main/demographics/race_ethnicity.json",
+        "path": "demographics/race_ethnicity.json",
+        "sha256": "4e9b30d5de54d5e8f921b1f537e3e51331f6d53fa37f1d127a45e38f9c85d214",
+        "sizeBytes": 338450
+      }
+    ]
+  },
   "packages": [
     {
       "dataDate": "2026-11-05",
@@ -214,6 +249,6 @@
       "sourceGroup": "CONGRESSIONAL_CURRENT"
     }
   ],
-  "publishedAt": "2026-11-07T05:07:30Z",
+  "publishedAt": "2026-12-18T20:05:48Z",
   "schemaVersion": 1
 }
