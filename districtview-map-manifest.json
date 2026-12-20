@@ -62,6 +62,12 @@
         "sizeBytes": 173124
       },
       {
+        "downloadUrl": "https://raw.githubusercontent.com/TheEduardoConde/DistrictTiles/main/demographics/country_of_birth.json",
+        "path": "demographics/country_of_birth.json",
+        "sha256": "f1b27d3f7a832b9c28ebc8fb55ac8d19d23eace7154b27d38263059a51d7ce7f",
+        "sizeBytes": 1011134
+      },
+      {
         "downloadUrl": "https://raw.githubusercontent.com/TheEduardoConde/DistrictTiles/main/demographics/homes_income_education.json",
         "path": "demographics/homes_income_education.json",
         "sha256": "55331b0236c9ab0c9221706f1d415fc20971491be593f268a8977b5e0f8d0848",
@@ -70,8 +76,8 @@
       {
         "downloadUrl": "https://raw.githubusercontent.com/TheEduardoConde/DistrictTiles/main/demographics/language.json",
         "path": "demographics/language.json",
-        "sha256": "ebaea5cdb08da255070b6afc61f79baa41b457aa52a531a04a5a8ff108386c10",
-        "sizeBytes": 298341
+        "sha256": "4d90d03170aed27969aa9ed1f7f9e7307ee380c9a64c9fab9f7ce3dfe3952a8c",
+        "sizeBytes": 837128
       },
       {
         "downloadUrl": "https://raw.githubusercontent.com/TheEduardoConde/DistrictTiles/main/demographics/people.json",
@@ -249,6 +255,6 @@
       "sourceGroup": "CONGRESSIONAL_CURRENT"
     }
   ],
-  "publishedAt": "2026-12-18T20:05:48Z",
+  "publishedAt": "2026-12-20T22:50:29Z",
   "schemaVersion": 1
 }
